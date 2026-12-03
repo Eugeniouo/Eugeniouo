@@ -2,4 +2,4 @@
 
 ## Hi, I’m Eugene
 
-I build tools for searching code and working with handwritten notes. I also built a C++ Gomoku engine that averaged about 100 ms per move against the course’s reference bots.
+I build tools for searching code and working with handwritten notes. My Xournal++ integration turns diagrams from an AI chat into notebook pages you can edit by hand. [See the example notebooks](https://github.com/Eugeniouo/xournalpp-mcp#editable-examples).
